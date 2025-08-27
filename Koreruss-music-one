@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KoreRuss Music One</title>
+<style>
+/* ----- General Styles ----- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    background: #121212;
+    color: #fff;
+}
+
+/* ----- Sidebar ----- */
+.sidebar {
+    width: 250px;
+    background: #1a1a1a;
+    padding: 20px;
+    position: fixed;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+
+.wallet-box {
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #222;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.wallet-box button {
+    padding: 8px 12px;
+    margin: 5px 0;
+    background: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.wallet-box img {
+    margin-top: 10px;
+    width: 120px;
+    height: 120px;
+    border-radius: 5px;
+}
+
+.wallet-box a button {
+    width: 100%;
+}
+
+/* ----- Main Content ----- */
+.main {
+    margin-left: 270px;
+    padding: 40px;
+    flex: 1;
+}
+
+#playlist li {
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+#playlist li:hover {
+    color: #ffcc00;
+}
+
+.photo-gallery img {
+    width: 150px;
+    margin: 10px;
+    border-radius: 5px;
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar with crypto wallets and PayPal -->
+<div class="sidebar">
+    <h2>Support KoreRuss Music</h2>
+
+    <div class="wallet-box" data-address="0xc2A49710D26e023F129C429F6494f2dB04809464">
+        <button onclick="copyWallet(this)">Copy ETH</button>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=0xc2A49710D26e023F129C429F6494f2dB04809464&size=120x120">
+    </div>
+
+    <div class="wallet-box" data-address="0xc2A49710D26e023F129C429F6494f2dB04809464">
+        <button onclick="copyWallet(this)">Copy BNB</button>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=0xc2A49710D26e023F129C429F6494f2dB04809464&size=120x120">
+    </div>
+
+    <div class="wallet-box" data-address="9vXyKbMr85Yaus38RQnjLjfxPWbCJVESbTmRH6JCWVE2">
+        <button onclick="copyWallet(this)">Copy SOL</button>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=9vXyKbMr85Yaus38RQnjLjfxPWbCJVESbTmRH6JCWVE2&size=120x120">
+    </div>
+
+    <div class="wallet-box" data-address="TTiPGCFSU2FTTX7x7NYrcHiPLFwxU9EDkE">
+        <button onclick="copyWallet(this)">Copy USDT</button>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=TTiPGCFSU2FTTX7x7NYrcHiPLFwxU9EDkE&size=120x120">
+    </div>
+
+    <div class="wallet-box" data-address="0xc2A49710D26e023F129C429F6494f2dB04809464">
+        <button onclick="copyWallet(this)">Copy USDC</button>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=0xc2A49710D26e023F129C429F6494f2dB04809464&size=120x120">
+    </div>
+
+    <div class="wallet-box" data-address="bc1qtdmk6j9lv4je3yhf2p9ksjlatdvjufs7xcatq8">
+        <button onclick="copyWallet(this)">Copy BTC</button>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=bc1qtdmk6j9lv4je3yhf2p9ksjlatdvjufs7xcatq8&size=120x120">
+    </div>
+
+    <div class="wallet-box" data-address="0xc2A49710D26e023F129C429F6494f2dB04809464">
+        <button onclick="copyWallet(this)">Copy XRP</button>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=0xc2A49710D26e023F129C429F6494f2dB04809464&size=120x120">
+    </div>
+
+    <div class="wallet-box">
+        <a href="https://www.paypal.me/KoreyRussell809" target="_blank">
+            <button>Donate via PayPal</button>
+        </a>
+    </div>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+    <h1>Welcome to KoreRuss Music One</h1>
+    <p>Stream your favorite tracks and support my music via crypto or PayPal!</p>
+
+    <!-- Music Player -->
+    <audio id="player" controls>
+        <source src="music/song1.mp3" type="audio/mpeg">
+    </audio>
+    <ul id="playlist">
+        <li data-src="music/song1.mp3">Song 1</li>
+        <li data-src="music/song2.mp3">Song 2</li>
+        <li data-src="music/song3.mp3">Song 3</li>
+    </ul>
+
+    <!-- Photo Gallery -->
+    <h2>Photos</h2>
+    <div class="photo-gallery">
+        <img src="images/photo1.jpg" alt="Photo 1">
+        <img src="images/photo2.jpg" alt="Photo 2">
+        <img src="images/photo3.jpg" alt="Photo 3">
+    </div>
+</div>
+
+<!-- Hidden background AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2772533792093956" crossorigin="anonymous"></script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+<script>
+// Copy wallet addresses
+function copyWallet(button) {
+    const walletBox = button.parentElement;
+    const address = walletBox.getAttribute('data-address');
+    navigator.clipboard.writeText(address).then(() => alert('Wallet address copied!'));
+}
+
+// Music playlist
+const player = document.getElementById('player');
+const playlistItems = document.querySelectorAll('#playlist li');
+playlistItems.forEach(item => {
+    item.addEventListener('click', () => {
+        player.src = item.dataset.src;
+        player.play();
+    });
+});
+</script>
+
+</body>
+</html>
