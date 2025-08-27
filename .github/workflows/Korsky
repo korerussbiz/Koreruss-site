@@ -1,0 +1,25 @@
+module.exports = {
+  siteMetadata: {
+    title: `KoreRuss Music One`,
+    description: `Official KoreRuss Music Website. Explore music, gallery, and support via PayPal & Crypto.`,
+    author: `Korey D Russell`,
+    siteUrl: `https://YOUR-USERNAME.github.io/REPO-NAME`,
+  },
+  plugins: [
+    `gatsby-plugin-image`,
+    `gatsby-plugin-sharp`,
+    `gatsby-transformer-sharp`,
+    {
+      resolve: `gatsby-plugin-manifest`,
+      options: {
+        name: `KoreRuss Music One`,
+        short_name: `KoreRuss`,
+        start_url: `/`,
+        background_color: `#000`,
+        theme_color: `#1db954`,
+        display: `standalone`,
+        icon: `static/images/logo.png`, // your site logo
+      },
+    },
+  ],
+}
